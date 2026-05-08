@@ -1,0 +1,124 @@
+@import "tailwindcss";
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --color-cyan-100: #d0f8ff;
+  --color-cyan-300: #8ae8ff;
+  --color-cyan-500: #00d2ff;
+  --color-cyan-700: #008eb3;
+  
+  --color-purple-100: #f2e6ff;
+  --color-purple-300: #cd9cff;
+  --color-purple-500: #a742ff;
+  --color-purple-700: #671baf;
+
+  --color-blue-100: #e6f0ff;
+  --color-blue-300: #99c2ff;
+  --color-blue-500: #3a86ff;
+  --color-blue-700: #1b52a6;
+
+  --color-brand-100: #d0f8ff;
+  --color-brand-200: #a3efff;
+  --color-brand-300: #8ae8ff;
+  --color-brand-400: #4bdfff;
+  --color-brand-500: #00d2ff;
+  --color-brand-600: #00a8cc;
+  --color-brand-700: #008eb3;
+  --color-brand-800: #006b88;
+  --color-brand-900: #004b61;
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-[#030305] text-gray-100 transition-colors duration-300;
+    background-image: 
+      radial-gradient(circle at 15% 50%, rgba(167, 66, 255, 0.15), transparent 25%),
+      radial-gradient(circle at 85% 30%, rgba(0, 210, 255, 0.15), transparent 25%),
+      radial-gradient(circle at 50% 100%, rgba(58, 134, 255, 0.15), transparent 30%);
+    background-attachment: fixed;
+  }
+  .dark body {
+    @apply bg-[#030305] text-gray-100;
+  }
+}
+
+.glass {
+  background: rgba(15, 15, 25, 0.4);
+  backdrop-filter: blur(24px) saturate(150%);
+  -webkit-backdrop-filter: blur(24px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+
+.dark .glass {
+  background: rgba(15, 15, 25, 0.4);
+  backdrop-filter: blur(24px) saturate(150%);
+  -webkit-backdrop-filter: blur(24px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+
+.glass-card {
+  background: linear-gradient(135deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.01) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  border-left: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.glass-nav {
+  background: rgba(5, 5, 10, 0.6);
+  backdrop-filter: blur(30px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.neon-text-cyan {
+  text-shadow: 0 0 10px rgba(0, 210, 255, 0.7), 0 0 20px rgba(0, 210, 255, 0.5);
+}
+
+.neon-text-purple {
+  text-shadow: 0 0 10px rgba(167, 66, 255, 0.7), 0 0 20px rgba(167, 66, 255, 0.5);
+}
+
+.neon-border {
+  border: 1px solid rgba(0, 210, 255, 0.5);
+  box-shadow: 0 0 15px rgba(0, 210, 255, 0.3), inset 0 0 15px rgba(0, 210, 255, 0.1);
+}
+
+/* Scrollbar hiding for slider */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+body.custom-cursor, 
+body.custom-cursor * {
+  cursor: none !important;
+}
+
+.glow-hover {
+  transition: all 0.3s ease;
+}
+.glow-hover:hover {
+  box-shadow: 0 0 25px rgba(0, 210, 255, 0.5);
+  border-color: rgba(0, 210, 255, 0.8);
+}
+
+.admin-glass {
+  background: rgba(10, 10, 15, 0.8);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mask-cutout {
+  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+}
+
